@@ -32,4 +32,4 @@ src/controllers, src/routes, src/models, src/middlewares, src/config
 Header `Authorization: Bearer <token>`. El token expira a los 60 s y responde 401.
 
 ## Autor
-Tu Nombre
+Miguel Suarez 
